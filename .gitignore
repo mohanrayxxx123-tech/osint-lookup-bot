@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+users_data.json
+blocked_users.json
+bot_config.json
+.env
